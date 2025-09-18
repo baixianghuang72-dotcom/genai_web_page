@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 化的演進</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        .section {
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem;
+            border-left: 2px solid #3b82f6;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -0.5rem;
+            top: 0.5rem;
+            width: 1rem;
+            height: 1rem;
+            background-color: #3b82f6;
+            border-radius: 50%;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="fixed top-0 left-0 right-0 z-50 bg-white shadow-lg">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-bold text-blue-600">AI 演進</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">首頁</a>
+                    <a href="#milestones" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">歷史里程碑</a>
+                    <a href="#tech" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">核心技術</a>
+                    <a href="#app" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">應用與挑戰</a>
+                    <a href="#future" class="nav-link text-gray-700 hover:text-blue-600 transition duration-300">未來展望</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-button" class="text-gray-700 hover:text-blue-600 focus:outline-none focus:text-blue-600">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="md:hidden hidden">
+                <a href="#home" class="nav-link block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100">首頁</a>
+                <a href="#milestones" class="nav-link block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100">歷史里程碑</a>
+                <a href="#tech" class="nav-link block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100">核心技術</a>
+                <a href="#app" class="nav-link block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100">應用與挑戰</a>
+                <a href="#future" class="nav-link block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100">未來展望</a>
+            </div>
+        </nav>
+    </div>
+
+    <main class="pt-24 pb-8">
+        <!-- 首頁 -->
+        <section id="home" class="section active bg-cover bg-center rounded-lg p-8 mx-4 md:mx-auto max-w-6xl" style="background-image: url('https://placehold.co/1200x600/1e40af/ffffff?text=AI+進化中');">
+            <div class="bg-black bg-opacity-50 p-8 rounded-lg text-center">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-4">AI 化的演進：從邏輯到智慧</h1>
+                <p class="text-lg text-gray-200 mt-4">從能下棋的程式到能創作藝術的工具，從輔助決策到自動駕駛，AI 的演進不僅僅是技術的突破，更是我們對智慧和未來的重新定義。</p>
+            </div>
+        </section>
+
+        <!-- 歷史里程碑 -->
+        <section id="milestones" class="section rounded-lg bg-white p-8 mx-4 md:mx-auto max-w-6xl mt-8">
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">歷史里程碑</h2>
+            <div class="space-y-8">
+                <div class="timeline-item">
+                    <h3 class="text-xl font-semibold text-blue-600">1956：達特茅斯會議</h3>
+                    <p class="text-gray-600 mt-2">AI 科學的誕生。這次會議正式確立了人工智慧作為一個獨立的學術領域。</p>
+                </div>
+                <div class="timeline-item">
+                    <h3 class="text-xl font-semibold text-blue-600">1997：深藍 (Deep Blue)</h3>
+                    <p class="text-gray-600 mt-2">IBM 的超級電腦深藍擊敗西洋棋世界冠軍 Garry Kasparov，證明 AI 在特定複雜任務上的強大能力。</p>
+                </div>
+                <div class="timeline-item">
+                    <h3 class="text-xl font-semibold text-blue-600">2016：AlphaGo</h3>
+                    <p class="text-gray-600 mt-2">Google DeepMind 開發的 AI 程式 AlphaGo 擊敗世界圍棋冠軍李世石，是深度學習的重要里程碑。</p>
+                </div>
+                <div class="timeline-item">
+                    <h3 class="text-xl font-semibold text-blue-600">2020年代：生成式 AI 的爆發</h3>
+                    <p class="text-gray-600 mt-2">以 ChatGPT、Midjourney 等為代表的生成式 AI 迅速普及，AI 開始具備內容創作能力。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 核心技術 -->
+        <section id="tech" class="section rounded-lg bg-white p-8 mx-4 md:mx-auto max-w-6xl mt-8">
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">核心技術</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">機器學習 (Machine Learning)</h3>
+                    <p class="text-gray-600">AI 從資料中學習並做出預測的基礎，是所有 AI 應用程式的核心。</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">深度學習 (Deep Learning)</h3>
+                    <p class="text-gray-600">透過多層次的神經網路處理複雜資料，是電腦視覺和自然語言處理的基石。</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">自然語言處理 (NLP)</h3>
+                    <p class="text-gray-600">使機器能夠理解、解釋和生成人類語言，讓聊天機器人等應用成為可能。</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">電腦視覺 (Computer Vision)</h3>
+                    <p class="text-gray-600">讓 AI 能夠從圖像和影片中「看見」並提取資訊，應用於臉部識別和自動駕駛。</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">強化學習 (Reinforcement Learning)</h3>
+                    <p class="text-gray-600">AI 透過與環境互動、試錯來學習最佳決策，例如在遊戲中找到致勝策略。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 應用與挑戰 -->
+        <section id="app" class="section rounded-lg bg-white p-8 mx-4 md:mx-auto max-w-6xl mt-8">
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">應用與挑戰</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">應用</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li><b>醫療保健：</b>輔助診斷與藥物研發</li>
+                        <li><b>交通：</b>自動駕駛與智慧交通管理</li>
+                        <li><b>金融：</b>詐騙偵測與信用評分</li>
+                        <li><b>內容創作：</b>寫作、繪畫與音樂創作</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">挑戰</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li><b>倫理問題：</b>偏見、隱私與責任歸屬</li>
+                        <li><b>工作取代：</b>AI 對就業市場的影響</li>
+                        <li><b>數據安全：</b>資料濫用與洩露風險</li>
+                        <li><b>技術限制：</b>AI 仍無法處理所有複雜情境</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 未來展望 -->
+        <section id="future" class="section rounded-lg bg-white p-8 mx-4 md:mx-auto max-w-6xl mt-8">
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">未來展望</h2>
+            <div class="space-y-6">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">通用人工智慧 (AGI)</h3>
+                    <p class="text-gray-600">AI 具備像人類一樣的學習和解決問題能力，能執行任何智力任務。</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">AI 民主化</h3>
+                    <p class="text-gray-600">AI 工具和技術將變得更易於使用和取得，讓更多人能夠參與 AI 的發展。</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">AI 協作</h3>
+                    <p class="text-gray-600">AI 將更多地作為人類的得力助手，與我們共同工作，提高生產力和創造力。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6 text-center">
+        <p>&copy; 2024 AI 化的演進。保留所有權利。</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('.section');
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            function showSection(id) {
+                sections.forEach(section => {
+                    section.classList.remove('active');
+                });
+                document.getElementById(id).classList.add('active');
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = e.target.getAttribute('href').substring(1);
+                    showSection(targetId);
+                    if (mobileMenu.classList.contains('active')) {
+                        mobileMenu.classList.remove('active');
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('active');
+            });
+
+            // Show initial section based on hash or default to home
+            const initialHash = window.location.hash.substring(1) || 'home';
+            showSection(initialHash);
+        });
+    </script>
+</body>
+</html>
